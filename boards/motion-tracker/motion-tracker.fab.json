@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "BLE 6-Axis Motion Tracker",
+  "source": "motion-tracker.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 27.0,
+    "height_mm": 26.5,
+    "min_drill_mm": 0.3
+  }
+}

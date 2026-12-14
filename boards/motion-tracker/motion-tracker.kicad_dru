@@ -1,0 +1,7 @@
+(version 2)
+
+(rule "U1_LGA_INNER_ESCAPE"
+	(condition "A.MemberOfFootprint('U1') || B.MemberOfFootprint('U1')")
+	(constraint clearance (min 0.095mm))
+	(constraint track_width (min 0.1mm))
+)

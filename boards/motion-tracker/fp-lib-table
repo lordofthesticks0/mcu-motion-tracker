@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "motion-tracker")(type "KiCad")(uri "${KIPRJMOD}/libs/motion-tracker.pretty")(options "")(descr "Project local footprints"))
+)

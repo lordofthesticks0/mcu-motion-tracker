@@ -1,0 +1,24 @@
+# KiCad scratch, local history and build outputs
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.lck
+~*.lck
+*-bak
+*.bak
+fp-info-cache
+*.kicad_prl
+.history/
+build/
+target/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.backplane/
+.backplane.json
+timelapse/
+mfg/screenshots/
+*.zip
+*.7z
